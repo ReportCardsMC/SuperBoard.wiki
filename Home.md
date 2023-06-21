@@ -20,11 +20,11 @@ To install SuperBoard, follow these simple steps:
 4. Modify the plugin configuration file (`config.yml`) to set up the database as well as desired leaderboards.
 5. Reload the plugin using the `/superboard reload` command to apply your changes.
 
-For more detailed installation instructions and troubleshooting, please refer to the [Installation Guide](installation-guide.md).
+For more detailed installation instructions and troubleshooting, please refer to the [Installation Guide](Installation-Guide).
 
 ## Frequently Asked Questions (FAQ)
 
-To help you get started and address any common queries, we have compiled a list of frequently asked questions about SuperBoard. Check out the [FAQ](faq.md) section to find answers to your questions.
+To help you get started and address any common queries, we have compiled a list of frequently asked questions about SuperBoard. Check out the [FAQ](Facts-And-Questions) section to find answers to your questions.
 
 ## Support
 
